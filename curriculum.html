@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum - CCIT</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      
+      background-color: #0f2b45;
+      color: #ECF0F1;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 90%;
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    h1 {
+      color: #F1C40F;
+      margin-bottom: 30px;
+    }
+
+    .objectives-grid {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .objective-btn {
+      flex: 1;
+      background: #0f2b45;
+      border: 2px solid #F1C40F;
+      border-radius: 10px;
+      padding: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+      text-align: left;
+    }
+
+    .objective-btn:hover {
+      background: #F1C40F;
+      color: #2C3E50;
+    }
+
+    .objective-btn h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: #F1C40F;
+    }
+
+    .objective-btn:hover h3 {
+      color: #2C3E50;
+    }
+
+    .objective-btn ol {
+      margin-left: 20px;
+      line-height: 1.6;
+    }
+
+    .curriculum {
+      display: none;
+      text-align: left;
+      margin-top: 30px;
+      padding: 20px;
+      background: #34495E;
+      border-radius: 10px;
+    }
+
+    .curriculum h2 {
+      color: #F1C40F;
+    }
+
+    .curriculum-section {
+      margin-top: 20px;
+    }
+
+    .course {
+      margin-bottom: 20px;
+      padding: 10px;
+      border-bottom: 1px solid #F1C40F;
+    }
+
+    nav a {
+      color: #ECF0F1;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a.active {
+      color: #F1C40F;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #0f2b45;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="curriculum.html">Curriculum</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Programs Objectives</h1>
+
+    <div class="objectives-grid">
+      <!-- BSIT Button -->
+      <div class="objective-btn" onclick="showCurriculum('bsit')">
+        <h3>Bachelor of Science in Information Technology (BSIT)</h3>
+        <ol>
+          <li>Prepare graduates to be equipped with the principles and theories of computing leading to design and develop technological solutions for the industry, government, and academe.</li>
+          <li>Develop globally competitive and well-rounded IT professionals for business solutions through innovations in the global digital community.</li>
+          <li>Produce ethically responsible leaders in the management of computing technologies.</li>
+        </ol>
+      </div>
+
+      <!-- BSCS Button -->
+      <div class="objective-btn" onclick="showCurriculum('bscs')">
+        <h3>Bachelor of Science in Computer Science (BSCS)</h3>
+        <ol>
+          <li>Prepare graduates to be equipped with the principles and theories of computing leading to the conduct of research and advanced studies.</li>
+          <li>Develop globally competitive and well-rounded CS professionals and researchers, proficient in designing and developing computing solutions.</li>
+          <li>Produce morally upright leaders in the fast-changing ICT industry.</li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- BSIT Curriculum -->
+    <div id="bsit" class="curriculum">
+      <h2>Information Technology Curriculum</h2>
+      <p>Explore the core and elective subjects that form the foundation of our IT program.</p>
+      <div class="curriculum-section">
+        <div class="course">
+          <h3>Networking Fundamentals</h3>
+          <p>Principles of computer networks, protocols, TCP/IP, LAN/WAN setup, and troubleshooting.</p>
+        </div>
+        <div class="course">
+          <h3>Database Systems</h3>
+          <p>SQL, ER models, normalization, and managing enterprise-level database solutions.</p>
+        </div>
+        <div class="course">
+          <h3>Systems Analysis & Design</h3>
+          <p>Techniques for analyzing business processes, modeling systems, and designing IT solutions.</p>
+        </div>
+        <div class="course">
+          <h3>Web & Mobile Development</h3>
+          <p>Development of responsive websites and mobile apps using modern frameworks.</p>
+        </div>
+        <div class="course">
+          <h3>Capstone Project</h3>
+          <p>Real-world IT solution development applying all learned concepts and technologies.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- BSCS Curriculum -->
+    <div id="bscs" class="curriculum">
+      <h2>Computer Science Curriculum</h2>
+      <p>Explore the core and elective subjects that form the foundation of our computer science program.</p>
+      <div class="curriculum-section">
+        <div class="course">
+          <h3>Programming Fundamentals</h3>
+          <p>Introduction to programming using languages like Python and Java. Covers control structures, functions, arrays, and object-oriented concepts.</p>
+        </div>
+        <div class="course">
+          <h3>Data Structures & Algorithms</h3>
+          <p>Efficient ways to store and process data using stacks, queues, linked lists, trees, graphs, sorting, and searching algorithms.</p>
+        </div>
+        <div class="course">
+          <h3>Database Management Systems</h3>
+          <p>Fundamentals of relational databases, SQL queries, ER models, normalization, and modern NoSQL technologies.</p>
+        </div>
+        <div class="course">
+          <h3>Web Development</h3>
+          <p>Full-stack development basics including HTML, CSS, JavaScript, server-side scripting, and database integration.</p>
+        </div>
+        <div class="course">
+          <h3>Artificial Intelligence</h3>
+          <p>Concepts in machine learning, neural networks, natural language processing, and data-driven decision-making.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 College of Communication and Information Technology</p>
+  </footer>
+
+  <script>
+    function showCurriculum(curriculumId) {
+      document.querySelectorAll(".curriculum").forEach(section => {
+        section.style.display = "none";
+      });
+      document.getElementById(curriculumId).style.display = "block";
+      window.scrollTo({ top: document.getElementById(curriculumId).offsetTop - 50, behavior: 'smooth' });
+    }
+  </script>
+  <script>
+  const header = document.querySelector("header");
+
+  document.addEventListener("mousemove", (e) => {
+    if (e.clientY < 50) {
+      header.classList.add("show-header");
+    } else {
+      header.classList.remove("show-header");
+    }
+  });
+</script>
+</body>
+</html>
+
+</body>
+</html>

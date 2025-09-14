@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College of Communication and Information Technology</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+   
+    .hero {
+  text-align: center;
+  padding: 250px 0px;
+  background: 
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),  
+    url('ccit2.jpg') no-repeat center center/cover; 
+  color: white;
+}
+
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .btn-center {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="curriculum.html">Curriculum</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to the College of Communication and Information Technology</h1>
+    <p>Empowering future innovators and communicators through technology, research, and collaboration.</p>
+    <a href="about.html" class="btn">Learn More</a>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="container programs-section">
+    <h2>Our Programs</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Bachelor of Science in Information Technology (BSIT)</h3>
+        <p>The BSIT program equips students with the knowledge and skills to design, develop, and manage information systems. It focuses on practical applications such as database management, networking, systems administration, and web development, preparing graduates for IT careers in business, industry, and government.</p>
+      </div>
+      <div class="card">
+        <h3>Bachelor of Science in Computer Science (BSCS)</h3>
+        <p>The BSCS program emphasizes computing theories, algorithms, and software development. Students gain expertise in programming, data structures, artificial intelligence, and cybersecurity. This program is ideal for those aiming to become software engineers, system analysts, researchers, or pursue further studies in advanced computing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About CCIT -->
+  <section class="container">
+    <h2>About Us</h2>
+    <p>The College of Communication and Information Technology (CCIT) is committed to shaping globally competitive graduates equipped with technical expertise, critical thinking, and communication skills. Our programs bridge technology with creativity to prepare students for success in the ever-changing digital world.</p>
+    <div class="btn-center">
+      <a href="curriculum.html" class="btn">Discover</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 College of Communication and Information Technology | All Rights Reserved</p>
+  </footer>
+  <script>
+  const header = document.querySelector("header");
+
+  document.addEventListener("mousemove", (e) => {
+    if (e.clientY < 50) {
+      header.classList.add("show-header");
+    } else {
+      header.classList.remove("show-header");
+    }
+  });
+</script>
+
+</body>
+</html>

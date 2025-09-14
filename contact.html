@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact - Computer Science</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="curriculum.html">Curriculum</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+  <h1>Contact Us</h1>
+  <p>We’re here to answer your questions and guide you through your Computer Science journey.</p>
+  
+  <h2>Department Office</h2>
+  <p><strong>Address:</strong> College of Communication and Information Technology, PRMSU, Iba, Zambales</p>
+  <p><strong>Email:</strong> prmsumain.ccit.sbo@gmail.com</p>
+  <p><strong>Phone:</strong> +63 900 123 4567</p>
+
+  <!-- Wrap in flexbox -->
+  <div style="display: flex; gap: 40px; align-items: flex-start;">
+    
+   <!-- Send Us a Message (right) -->
+    <div style="flex: 1;">
+      <h2>Send Us a Message</h2>
+      <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your Name" required><br><br>
+        
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" placeholder="Write your message..." rows="5" required></textarea><br><br>
+        
+        <button type="submit">Send</button>
+      </form>
+    </div>
+     <!-- Office Hours (left) -->
+    <div style="flex: 1;">
+      <h2>Office Hours</h2>
+      <ul>
+        <li>Monday – Friday: 8:00 AM – 5:00 PM</li>
+        <li>Saturday - Sunday: Closed</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+  <footer>
+    <p>&copy; 2025 College of Communication and Information Technology</p>
+  </footer>
+  <script>
+  const header = document.querySelector("header");
+
+  document.addEventListener("mousemove", (e) => {
+    if (e.clientY < 50) {
+      header.classList.add("show-header");
+    } else {
+      header.classList.remove("show-header");
+    }
+  });
+</script>
+</body>
+</html>
